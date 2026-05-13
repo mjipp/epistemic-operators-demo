@@ -1,8 +1,10 @@
 # epistemic-operators-demo
 
-A small, self-contained Python project demonstrating transparent, iterative scientific reasoning over a toy knowledge state.
+A small, self-contained Python project demonstrating transparent, iterative scientific reasoning over constrained knowledge states.
 
-This repository is intentionally compact. It does not use proprietary code, private data, external APIs, or real biomedical claims. The included example is fictional and exists only to show a programming style for provenance-aware reasoning systems.
+This repository is intentionally compact. It does not use proprietary code, private data, or external APIs. It includes both a fictional toy example and a manually curated abstract-derived 
+demonstration using published biomedical literature summaries. The project is intended to show a programming style for provenance-aware reasoning systems, not to make biomedical or medical 
+recommendations.
 
 ## What This Project Demonstrates
 
